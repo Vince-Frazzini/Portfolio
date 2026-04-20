@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vince Frazzini</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+
+  <!-- Typed.js -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header id="header">
+    <div class="logo">
+      <span>VF</span>
+    </div>
+    <nav>
+      <ul class="nav-bar" id="nav-bar">
+        <li><a class="nav-link active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#resume">Resume</a></li>
+        <li><a class="nav-link" href="#portfolio">Portfolio</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger" id="hamburger">
+      <div class="line1"></div>
+      <div class="line2"></div>
+      <div class="line3"></div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HOME ===== -->
+    <section id="home">
+      <div class="filter"></div>
+      <div class="intro">
+        <h3>Vince Frazzini</h3>
+        <p>I'm a <span id="typed-text"></span></p>
+        <div class="social-media">
+          <a href="https://github.com/Vince-Frazzini" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="bx bxl-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/vince-frazzini" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="bx bxl-linkedin"></i>
+          </a>
+        </div>
+        <div class="intro-btns">
+          <a href="#resume" class="btn btn-primary">View Resume</a>
+          <a href="#portfolio" class="btn btn-outline">See Projects</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about">
+      <div class="section-header">
+        <h2>About</h2>
+        <hr />
+      </div>
+      <div class="about-container">
+        <div class="about-text">
+          <h4>Software Engineer &amp; CS Student</h4>
+          <p>
+            CS student at the University of Colorado Boulder building production-quality full-stack
+            systems. My focus is on frontend architecture and developer infrastructure — turning
+            complex problems into clean, maintainable products.
+          </p>
+          <p>
+            I enjoy working across the full stack: from React SPAs and component testing to CI/CD
+            pipelines, containerized deployments, and cloud infrastructure on GCP.
+          </p>
+        </div>
+        <div class="about-details">
+          <div class="detail-col">
+            <p><strong>School:</strong> CU Boulder</p>
+            <p><strong>Degree:</strong> B.S. Computer Science</p>
+            <p><strong>Location:</strong> Boulder, CO</p>
+          </div>
+          <div class="detail-col">
+            <p><strong>Graduation:</strong> May 2026</p>
+            <p><strong>Focus:</strong> Full-Stack &amp; DevOps</p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/Vince-Frazzini" target="_blank">Vince-Frazzini</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills">
+      <div class="section-header">
+        <h2>Skills</h2>
+        <hr />
+      </div>
+      <p class="section-sub">
+        Hands-on experience building full-stack applications, automated pipelines, and cloud-deployed services.
+      </p>
+      <div class="skills-grid">
+
+        <div class="skill-group">
+          <h4>Languages</h4>
+          <ul>
+            <li>JavaScript</li>
+            <li>Java</li>
+            <li>C++</li>
+            <li>HTML &amp; CSS</li>
+            <li>SQL</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h4>Frontend</h4>
+          <ul>
+            <li>React 19</li>
+            <li>React Router</li>
+            <li>Vite</li>
+            <li>Vitest</li>
+            <li>Testing Library</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h4>Backend</h4>
+          <ul>
+            <li>Spring Boot</li>
+            <li>REST APIs</li>
+            <li>Spring Security</li>
+            <li>JPA / Hibernate</li>
+            <li>JWT Auth</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h4>Infrastructure</h4>
+          <ul>
+            <li>Docker</li>
+            <li>GitHub Actions</li>
+            <li>GCP Cloud Run</li>
+            <li>Kafka</li>
+            <li>Redis</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h4>Databases</h4>
+          <ul>
+            <li>MySQL</li>
+            <li>Google Cloud SQL</li>
+            <li>Testcontainers</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h4>Tools</h4>
+          <ul>
+            <li>Git &amp; GitHub</li>
+            <li>ESLint</li>
+            <li>Prometheus</li>
+            <li>Grafana</li>
+            <li>GCP Secret Manager</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== RESUME ===== -->
+    <section id="resume">
+      <div class="section-header">
+        <h2>Resume</h2>
+        <hr />
+      </div>
+      <p class="section-sub">
+        CS student with hands-on experience in full-stack development, cloud infrastructure, and automated CI/CD pipelines.
+      </p>
+
+      <div class="resume-grid">
+
+        <!-- Education -->
+        <div class="resume-col">
+          <h3 class="resume-col-title"><i class="bx bxs-graduation"></i> Education</h3>
+
+          <div class="resume-item">
+            <h4>B.S. Computer Science</h4>
+            <span class="resume-date">Expected May 2026</span>
+            <p class="resume-place">University of Colorado Boulder — Boulder, CO</p>
+            <p>Relevant coursework: Data Structures &amp; Algorithms, Computer Systems, Database Systems,
+              Software Development Tools, Linear Algebra, Principles of Programming Languages.</p>
+          </div>
+        </div>
+
+        <!-- Projects -->
+        <div class="resume-col">
+          <h3 class="resume-col-title"><i class="bx bx-code-alt"></i> Projects</h3>
+
+          <div class="resume-item">
+            <h4>Digital ID</h4>
+            <span class="resume-date">2025 – Present</span>
+            <p class="resume-place">React 19 · Spring Boot · MySQL · Redis · Kafka · GCP</p>
+            <ul>
+              <li>Built the React 19 frontend for a full-stack digital identity platform, delivering
+                role-based route guards, skeleton loading screens, and a mobile-first responsive UI.</li>
+              <li>Designed and maintained the GitHub Actions CI/CD pipeline — lint → unit tests →
+                integration tests (Testcontainers) → build → deploy to GCP Cloud Run on every merge.</li>
+              <li>Integrated with 116 REST API endpoints across credential management, admin workflows,
+                QR code sharing, and a developer API key system.</li>
+            </ul>
+          </div>
+
+          <div class="resume-item">
+            <h4>HTML &amp; CSS Demo</h4>
+            <span class="resume-date">2023</span>
+            <p class="resume-place">HTML · CSS</p>
+            <ul>
+              <li>Built foundational web components exploring semantic HTML structure and modern CSS layouts.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="resume-cta">
+        <!-- Replace href with your actual resume PDF path when added -->
+        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+      </div>
+    </section>
+
+    <!-- ===== PORTFOLIO ===== -->
+    <section id="portfolio">
+      <div class="section-header">
+        <h2>Portfolio</h2>
+        <hr />
+      </div>
+      <p class="section-sub">Featured projects. Use the filters to explore by category.</p>
+
+      <div class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="devops">DevOps</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolio-grid">
+
+        <div class="portfolio-card" data-category="fullstack devops">
+          <div class="card-img">
+            <i class="bx bx-id-card card-icon"></i>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Full Stack · DevOps</span>
+            <h4>Digital ID</h4>
+            <p>Paperless identity platform — verify credentials once, share anywhere via QR code.
+               OCR pipeline, biometric face matching, role-based access, and full CI/CD to GCP Cloud Run.</p>
+            <div class="card-tags">
+              <span>React 19</span>
+              <span>Spring Boot</span>
+              <span>GCP</span>
+              <span>Kafka</span>
+              <span>MySQL</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/Vince-Frazzini" target="_blank" rel="noopener">
+                <i class="bx bxl-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add more project cards here -->
+
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact">
+      <div class="section-header">
+        <h2>Contact</h2>
+        <hr />
+      </div>
+      <p class="section-sub">
+        Open to internships and full-time software engineering opportunities. Reach out any time.
+      </p>
+      <div class="contact-container">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="bx bx-map"></i>
+            <div>
+              <strong>Location</strong>
+              <p>Boulder, CO</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="bx bx-envelope"></i>
+            <div>
+              <strong>Email</strong>
+              <!-- TODO: replace with your actual email -->
+              <p><a href="mailto:your.email@colorado.edu">your.email@colorado.edu</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="bx bxl-github"></i>
+            <div>
+              <strong>GitHub</strong>
+              <p><a href="https://github.com/Vince-Frazzini" target="_blank" rel="noopener">github.com/Vince-Frazzini</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="bx bxl-linkedin"></i>
+            <div>
+              <strong>LinkedIn</strong>
+              <!-- TODO: replace with your actual LinkedIn URL -->
+              <p><a href="https://linkedin.com/in/vince-frazzini" target="_blank" rel="noopener">linkedin.com/in/vince-frazzini</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-message">
+          <h4>Let's build something great.</h4>
+          <p>
+            I usually respond within 24 hours. You can also find me on GitHub and LinkedIn
+            for project collaboration and networking.
+          </p>
+          <div class="contact-btns">
+            <a href="mailto:your.email@colorado.edu" class="btn btn-primary">
+              <i class="bx bx-send"></i> Email Me
+            </a>
+            <a href="https://github.com/Vince-Frazzini" target="_blank" rel="noopener" class="btn btn-outline">
+              <i class="bx bxl-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p class="copyright">
+      &copy; 2026 <strong>Vince Frazzini</strong> · Built with vanilla HTML, CSS &amp; JS
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
