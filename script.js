@@ -2,9 +2,9 @@
 new Typed('#typed-text', {
   strings: [
     'Software Engineer',
-    'Frontend Developer',
-    'Full-Stack Builder',
-    'CS Student @ CU Boulder',
+    'Finance &amp; CS Student',
+    'Full-Stack Developer',
+    'Fintech Enthusiast',
   ],
   typeSpeed: 60,
   backSpeed: 35,
